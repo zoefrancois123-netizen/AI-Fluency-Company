@@ -103,3 +103,4 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
 .tf-founder .tf-copy{padding-left:5vw}.tf-founder h2{margin-bottom:24px}.tf-founder .tf-copy p{color:var(--soft);font-size:18px;margin:0 0 18px}
 @media(max-width:920px){.tf-founder{grid-template-columns:minmax(0,1fr)}.tf-founder .tf-copy{padding-left:max(5vw,20px)}.tf-logo{padding:36px 20px}.tf-logo img{width:min(320px,76%)}}
 @media(max-width:700px){.tf-three{grid-template-columns:minmax(0,1fr);gap:24px}.tf-three li{display:grid;grid-template-columns:112px minmax(0,1fr);gap:20px;align-items:center}.tf-three img{width:112px;margin:0}.tf-three h3{font-size:23px}.tf-three p{font-size:18px}}
+.tf-doc{max-width:900px}.tf-doc h2{margin:44px 0 12px;font-size:28px}.tf-doc h3{margin:22px 0 4px;font-size:19px}.tf-doc p{margin:0 0 14px;color:var(--soft);font-size:18px;max-width:38em}.tf-doc a{color:#2456b3}.tf-doc mark{background:#ffe9a8;color:var(--ink);padding:1px 6px;border-radius:4px}
