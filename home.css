@@ -107,14 +107,12 @@ html{scroll-behavior:smooth;scroll-padding-top:20px}
 
 .tf-polhead{padding-block:72px 64px}.tf-polhead h1{max-width:17em}.tf-polhead .tf-lead{max-width:36em}
 .tf-poltop{border-top:1px solid var(--line)}
-.tf-eight{list-style:none;counter-reset:e;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6vw}
-.tf-eight li{counter-increment:e;position:relative;padding:22px 0 22px 58px;border-top:1px solid var(--line)}
-.tf-eight li::before{content:counter(e);position:absolute;left:0;top:16px;font-size:30px;font-weight:750;line-height:1.3;color:#0b7f7c}
-.tf-eight p,.tf-law p,.tf-faq dd{margin:0;color:var(--soft);text-wrap:pretty}
+.tf-four li{border-color:var(--teal)}.tf-four li:nth-child(2){border-color:var(--blue)}.tf-four li:nth-child(3){border-color:var(--violet)}.tf-four li:nth-child(4){border-color:var(--ink)}
+.tf-law p,.tf-faq dd{margin:0;color:var(--soft);text-wrap:pretty}
 .tf-shadow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 7vw}
 .tf-shadow h2{margin-bottom:26px}.tf-shadow p{margin:0 0 18px;font-size:18px;color:#d5e0f0}.tf-shadow h3{font-size:24px;color:var(--teal);margin-top:6px}
 .tf-shadow ul{margin:0 0 22px;padding-left:22px;font-size:18px}.tf-shadow li{margin-bottom:10px}.tf-shadow li::marker{color:var(--teal)}
 .tf-polnote{margin:44px 0 0;color:var(--soft);font-size:18px}.tf-polnote a,.tf-law a{color:#2456b3;font-weight:600;text-underline-offset:4px}
 .tf-law{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}.tf-law li{border-top:4px solid var(--ink);padding-top:18px}.tf-law a{white-space:nowrap}
 .tf-faq{margin:0}.tf-faq div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:6px 5vw;padding:22px 0;border-top:1px solid var(--line)}.tf-faq dt{font-weight:700;font-size:20px;line-height:1.35}.tf-faq dd{font-size:18px}
-@media(max-width:700px){.tf-polhead{padding-block:44px 48px}.tf-eight,.tf-shadow,.tf-law,.tf-faq div{grid-template-columns:minmax(0,1fr)}.tf-polnote{margin-top:32px}.tf-law{gap:26px}}
+@media(max-width:700px){.tf-polhead{padding-block:44px 48px}.tf-shadow,.tf-law,.tf-faq div{grid-template-columns:minmax(0,1fr)}.tf-polnote{margin-top:32px}.tf-law{gap:26px}}
